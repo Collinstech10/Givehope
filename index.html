@@ -12,13 +12,13 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="announcement"><span class="announcement-dot"></span> Small acts create lasting change. <a href="#campaigns">Explore campaigns <span>↗</span></a></div>
+  <div class="announcement"><span class="announcement-dot"></span> Small acts create lasting change. <a href="#campaigns">Explore fundraisers <span>↗</span></a></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="GiveHope home"><span class="brand-mark">g</span><span>give<span class="brand-light">hope</span></span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="main-nav" id="mainNav">
       <a href="#home" class="nav-link active">Home</a>
-      <a href="#campaigns" class="nav-link">Explore campaigns</a>
+      <a href="#campaigns" class="nav-link">Explore fundraisers</a>
       <a href="#how-it-works" class="nav-link">How it works</a>
     </nav>
     <a class="button button-dark header-cta" href="#campaigns">Find a cause <span>↗</span></a>
@@ -31,7 +31,7 @@
         <h1>Good things<br>happen when<br><span>we give.</span></h1>
         <p class="hero-description">A simple way to support people, uplift communities, and bring meaningful ideas to life. Find a cause close to your heart.</p>
         <div class="hero-actions">
-          <a class="button button-green" href="#campaigns">Explore campaigns <span>↗</span></a>
+          <a class="button button-green" href="#campaigns">Explore fundraisers <span>↗</span></a>
           <a class="text-link" href="#how-it-works">How GiveHope works <span>→</span></a>
         </div>
         <div class="hero-proof">
@@ -54,15 +54,17 @@
 
     <section class="campaign-section section-wrap" id="campaigns">
       <div class="section-heading">
-        <div><div class="eyebrow"><span class="eyebrow-line"></span> Make an impact</div><h2>Causes worth<br><span>showing up for.</span></h2></div>
-        <p>From urgent needs to big dreams, discover campaigns making a difference. Choose a cause and be part of the story.</p>
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> Make an impact</div><h2>Fundraisers that<br><span>matter to me.</span></h2></div>
+        <p>Choose a fundraiser to support. Every contribution brings the goal closer.</p>
       </div>
       <div class="filter-row">
         <div class="filter-tabs" role="group" aria-label="Filter campaigns">
-          <button class="filter-btn active" data-filter="All">All causes <span id="allCount">0</span></button>
-          <button class="filter-btn" data-filter="Education">Education</button>
-          <button class="filter-btn" data-filter="Health">Health</button>
-          <button class="filter-btn" data-filter="Community">Community</button>
+          <button class="filter-btn active" data-filter="All">All fundraisers <span id="allCount">0</span></button>
+          <button class="filter-btn" data-filter="Project">Project</button>
+          <button class="filter-btn" data-filter="Poor">Poor</button>
+          <button class="filter-btn" data-filter="BMW">BMW</button>
+          <button class="filter-btn" data-filter="Gift">Gift</button>
+          <button class="filter-btn" data-filter="Christmas">Christmas</button>
         </div>
         <label class="search-box"><span>⌕</span><input id="campaignSearch" type="search" placeholder="Search causes..." aria-label="Search campaigns"></label>
       </div>
@@ -75,7 +77,7 @@
       <div class="section-wrap how-inner">
         <div class="how-intro"><div class="eyebrow"><span class="eyebrow-line"></span> Simple by design</div><h2>Giving should<br>feel <span>easy.</span></h2><p>Three simple steps are all it takes to support something that matters to you.</p><a class="button button-dark" href="#campaigns">Find your cause <span>↗</span></a></div>
         <div class="steps">
-          <article class="step"><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Find a cause</h3><p>Explore campaigns and discover the people, projects, and communities you want to support.</p></article>
+          <article class="step"><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Find a cause</h3><p>Explore fundraisers and discover the people, projects, and communities you want to support.</p></article>
           <article class="step"><span class="step-no">02</span><div class="step-icon">♡</div><h3>Make it count</h3><p>Choose an amount that feels right. Every contribution, big or small, makes a difference.</p></article>
           <article class="step"><span class="step-no">03</span><div class="step-icon">✳</div><h3>Spread the hope</h3><p>Share a campaign with your people and help its story reach even further.</p></article>
         </div>
@@ -89,7 +91,7 @@
 
   <footer class="site-footer">
     <div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">g</span><span>give<span class="brand-light">hope</span></span></a><p>Bringing good people together<br>for causes that matter.</p><div class="footer-links"><a href="#home">Home</a><a href="#campaigns">Campaigns</a><a href="#how-it-works">How it works</a></div></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> GiveHope. Made for good.</span><span>Demo experience · No real payments are processed.</span></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> GiveHope. Made for good.</span><span>Manual bank transfers · Donations are verified by the admin.</span></div>
   </footer>
 
   <div class="modal-backdrop hidden" id="campaignModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
